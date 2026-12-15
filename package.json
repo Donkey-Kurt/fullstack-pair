@@ -1,10 +1,10 @@
 {
   "name": "dsh-fullstack-pair",
-  "version": "1.2.3",
+  "version": "1.2.5",
   "type": "module",
   "description": "多目录任务范围：让一个会话在多个任意目录间共享检索范围（DSH 插件，含 GUI 菜单与系统提示注入）。",
   "engines": {
-    "dsh": "^0.2.2-rc.1"
+    "dsh": "^0.3.0-rc.2"
   },
   "repository": {
     "type": "git",

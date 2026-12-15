@@ -6,12 +6,12 @@
 
 | 项 | 当前值 | 改成 |
 |---|---|---|
-| `package.json` 的 `name` | `@local/fullstack-pair` | 你自己的 npm scope，例如 `@your-name/fullstack-pair`。`@local` 是本地占位，公开发布不可用 |
+| `package.json` 的 `name` | `dsh-fullstack-pair` | 你自己的 npm scope，例如 `@your-name/fullstack-pair` |
 | `package.json` 的 `repository.url` | `git+https://github.com/YOUR-GITHUB-NAME/fullstack-pair.git` | 你的真实仓库地址（市场详情页会读它显示 README） |
 | `package.json` 的 `private` | `true` | 发布到 npm 前**删掉这一行**；只在 GitHub 分发 tgz 可保留 |
-| 版本号 | `1.2.2` | 每次发布递增（SemVer：修 bug 补丁位、加功能次版本位） |
+| 版本号 | `1.2.5` | 每次发布递增（SemVer：修 bug 补丁位、加功能次版本位） |
 
-`engines.dsh` 已声明为 `^0.2.2-rc.1`：表示只在验证过的那条版本线上可用。如果之后适配了更早/更晚的宿主，改这个范围即可——市场用它判断兼容性。
+`engines.dsh` 已声明为 `^0.3.0-rc.2`：表示只在验证过的那条版本线上可用。如果之后适配了更早/更晚的宿主，改这个范围即可——市场用它判断兼容性。
 
 ## 二、三种分发方式
 
@@ -29,14 +29,14 @@ pnpm pack --pack-destination dist
 plugin_manager install_bundle <下载后的 tgz 绝对路径>
 ```
 
-升级：先 `remove_bundle @local/fullstack-pair`，再装新 tgz。
+升级：先 `remove_bundle dsh-fullstack-pair`，再装新 tgz。
 
 ### 方式 B：npm 公开发布
 
 1. 按第一节改包名、删 `private`；
 2. `npm login`（需要你自己的账号，AI 不代做）；
 3. `npm publish --access public`；
-4. 别人安装：`plugin_manager install_bundle @your-name/fullstack-pair@1.2.2`。
+4. 别人安装：`plugin_manager install_bundle @your-name/fullstack-pair@1.2.5`。
 
 ### 方式 C：上架社区市场（供人发现）
 

@@ -44,7 +44,7 @@
  * `pair.config.json` 仅用于**预置**：`defaults` 里的目录会在每个新会话首次访问时自动
  * 纳入范围（适合长期固定的工程）。留空即纯运行时模式，插件依然完整可用。
  *
- * @module @local/fullstack-pair
+ * @module dsh-fullstack-pair
  */
 
 import {

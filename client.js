@@ -12,7 +12,7 @@
  * 准确性：每次打开菜单都实时向 Host 拉取，不做本地缓存。
  */
 window.__ModuleLoader__.load({
-  id: '@local/fullstack-pair',
+  id: 'dsh-fullstack-pair',
   factory(require) {
     /** 范围读写端点。 */
     const SCOPE_PATH = '/api/fullstack-pair/scope';
